@@ -27,3 +27,10 @@ C:\Users\Ольга\Desktop\Shop\obj\Debug\Shop.csproj.CoreCompileInputs.cache
 C:\Users\Ольга\Desktop\Shop\obj\Debug\Shop.csproj.Up2Date
 C:\Users\Ольга\Desktop\Shop\obj\Debug\Shop.exe
 C:\Users\Ольга\Desktop\Shop\obj\Debug\Shop.pdb
+C:\Users\Ольга\Desktop\Shop\obj\Debug\Shop.exe.config
+C:\Users\Ольга\Desktop\Shop\obj\Debug\pages\SellerPage.g.cs
+C:\Users\Ольга\Desktop\Shop\obj\Debug\pages\SellerPage.baml
+C:\Users\Ольга\Desktop\Shop\obj\Debug\pages\Redact.g.cs
+C:\Users\Ольга\Desktop\Shop\obj\Debug\pages\Redact.baml
+C:\Users\Ольга\Desktop\Shop\obj\Debug\pages\Add.g.cs
+C:\Users\Ольга\Desktop\Shop\obj\Debug\pages\Add.baml

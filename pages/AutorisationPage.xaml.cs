@@ -44,6 +44,11 @@ namespace Shop.pages
                 MessageBox.Show("Добро пожаловать " + existingUser.fio, "Сообщение", MessageBoxButton.OK, MessageBoxImage.Information);
                 NavigationService.Navigate(new pages.AdminPage(selectedUser: existingUser));
             }
+            else if (existingUser.RoleId == 2)
+            {
+                MessageBox.Show("Добро пожаловать " + existingUser.fio, "Сообщение", MessageBoxButton.OK, MessageBoxImage.Information);
+                NavigationService.Navigate(new pages.SellerPage());
+            }
             else
             {
                 MessageBox.Show("Добро пожаловать " + existingUser.fio, "Сообщение", MessageBoxButton.OK, MessageBoxImage.Information);

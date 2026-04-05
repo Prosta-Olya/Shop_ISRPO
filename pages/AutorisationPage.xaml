@@ -33,13 +33,13 @@
                 <TextBlock Grid.Row="0" TextAlignment="Center" VerticalAlignment="Center" FontSize="50">Авторизация</TextBlock>
 
                 <StackPanel Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center">
-                    <TextBlock FontSize="30">Введите Login</TextBlock>
-                    <TextBox Text="{Binding login}" BorderThickness="2" Width="550" Height="50" Padding="10 2" FontSize="30"></TextBox>
+                    <TextBlock FontSize="30" x:Name="LoginTextBox">Введите Login</TextBlock>
+                    <TextBox Text="{Binding Login}" BorderThickness="2" Width="550" Height="50" Padding="10 2" FontSize="30"></TextBox>
                 </StackPanel>
 
                 <StackPanel Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center">
-                    <TextBlock FontSize="30">Введите Пароль</TextBlock>
-                    <TextBox Text="{Binding password}" BorderThickness="2" Width="550" Height="50" Padding="10 2" FontSize="30"></TextBox>
+                    <TextBlock FontSize="30" x:Name="PasswordTextBox">Введите Пароль</TextBlock>
+                    <TextBox Text="{Binding Password}" BorderThickness="2" Width="550" Height="50" Padding="10 2" FontSize="30"></TextBox>
                 </StackPanel>
 
                 <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Center">

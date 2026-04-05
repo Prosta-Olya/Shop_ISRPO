@@ -40,9 +40,9 @@
      SelectionMode="Single">
             <DataGrid.Columns>
                 <DataGridTextColumn Header="Фамилия Имя Отчество" Binding="{Binding fio}" Width="*"/>
-                <DataGridTextColumn Header="Логин" Binding="{Binding login}" Width="*"/>
-                <DataGridTextColumn Header="Пароль" Binding="{Binding password}" Width="*"/>
-                <DataGridTextColumn Header="Роль" Binding="{Binding admin}" Width="*"/>
+                <DataGridTextColumn Header="Логин" Binding="{Binding Login}" Width="*"/>
+                <DataGridTextColumn Header="Пароль" Binding="{Binding Password}" Width="*"/>
+                <DataGridTextColumn Header="Роль" Binding="{Binding RoleId}" Width="*"/>
             </DataGrid.Columns>
         </DataGrid>
     </Grid>

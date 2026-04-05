@@ -40,12 +40,12 @@
 
                 <StackPanel Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center">
                     <TextBlock FontSize="30">Введите Login</TextBlock>
-                    <TextBox Text="{Binding login}" BorderThickness="2" Width="550" Height="50" Padding="10 2" FontSize="30"></TextBox>
+                    <TextBox Text="{Binding Login}" BorderThickness="2" Width="550" Height="50" Padding="10 2" FontSize="30"></TextBox>
                 </StackPanel>
 
                 <StackPanel Grid.Row="3" HorizontalAlignment="Center" VerticalAlignment="Center">
                     <TextBlock FontSize="30">Введите Пароль</TextBlock>
-                    <TextBox Text="{Binding password}" BorderThickness="2" Width="550" Height="50" Padding="10 2" FontSize="30"></TextBox>
+                    <TextBox Text="{Binding Password}" BorderThickness="2" Width="550" Height="50" Padding="10 2" FontSize="30"></TextBox>
                 </StackPanel>
 
                 <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Center">

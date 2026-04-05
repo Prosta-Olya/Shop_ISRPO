@@ -10,11 +10,11 @@ none
 false
 DEBUG;TRACE
 C:\Users\Ольга\Desktop\Shop\App.xaml
-5-1630145062
+8-1954520322
 2-690067875
-21-510468421
+241788746095
 18-690519021
-MainWindow.xaml;pages\AdminPage.xaml;pages\AutorisationPage.xaml;pages\LKPage.xaml;pages\RegisterPage.xaml;
+MainWindow.xaml;pages\Add.xaml;pages\AdminPage.xaml;pages\AutorisationPage.xaml;pages\LKPage.xaml;pages\Redact.xaml;pages\RegisterPage.xaml;pages\SellerPage.xaml;
 
 False
 
