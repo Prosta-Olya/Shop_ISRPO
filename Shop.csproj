@@ -83,17 +83,26 @@
     <Compile Include="pages\AdminPage.xaml.cs">
       <DependentUpon>AdminPage.xaml</DependentUpon>
     </Compile>
+    <Compile Include="pages\AllOrdersUsers.xaml.cs">
+      <DependentUpon>AllOrdersUsers.xaml</DependentUpon>
+    </Compile>
     <Compile Include="pages\AutorisationPage.xaml.cs">
       <DependentUpon>AutorisationPage.xaml</DependentUpon>
     </Compile>
     <Compile Include="pages\LKPage.xaml.cs">
       <DependentUpon>LKPage.xaml</DependentUpon>
     </Compile>
+    <Compile Include="pages\OrdersPage.xaml.cs">
+      <DependentUpon>OrdersPage.xaml</DependentUpon>
+    </Compile>
     <Compile Include="pages\Redact.xaml.cs">
       <DependentUpon>Redact.xaml</DependentUpon>
     </Compile>
     <Compile Include="pages\SellerPage.xaml.cs">
       <DependentUpon>SellerPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="pages\UserOrderPage.xaml.cs">
+      <DependentUpon>UserOrderPage.xaml</DependentUpon>
     </Compile>
     <Compile Include="Products.cs">
       <DependentUpon>ShopModel.tt</DependentUpon>
@@ -142,11 +151,19 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
+    <Page Include="pages\AllOrdersUsers.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="pages\AutorisationPage.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="pages\LKPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="pages\OrdersPage.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
@@ -159,6 +176,10 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="pages\SellerPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="pages\UserOrderPage.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

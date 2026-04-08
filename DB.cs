@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Shop
 {
-    public class DB
+    public static class DB
     {
         public static ShopEntities Context = new ShopEntities();
     }

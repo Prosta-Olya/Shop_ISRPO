@@ -17,20 +17,23 @@
         <StackPanel VerticalAlignment="Center" Grid.Row="0">
             <TextBlock Text="Управление товарами" FontSize="50" TextAlignment="Center"></TextBlock>
             <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="10">
-                <Border Width="200" Height="70" CornerRadius="20" Background="Green" Margin="0 0 10 0">
+                <Border Width="200" Height="50" CornerRadius="20" Background="Green" Margin="0 0 10 0">
                     <Button Content="Добавить товар" Background="Transparent" BorderBrush="Transparent" Foreground="White" FontSize="20" Click="Button_Click_1"/>
                 </Border>
-                <Border Width="200" Height="70" CornerRadius="20" Background="Violet" Margin="0 0 10 0">
+                <Border Width="200" Height="50" CornerRadius="20" Background="Violet" Margin="0 0 10 0">
                     <Button Content="Редактировать товар" Background="Transparent" BorderBrush="Transparent" Foreground="White" FontSize="19" Click="Button_Click_2"/>
                 </Border>
-                <Border Width="200" Height="70" CornerRadius="20" Background="Violet" Margin="0 0 10 0">
+                <Border Width="200" Height="50" CornerRadius="20" Background="Violet" Margin="0 0 10 0">
                     <Button Content="Удалить товар" Background="Transparent" BorderBrush="Transparent" Foreground="White" FontSize="20" Click="Button_Click_3"/>
                 </Border>
-                <Border Width="100" Height="70" CornerRadius="20" Background="Red">
+                <Border Width="100" Height="50" CornerRadius="20" Background="Red">
                     <Button Content="Выход" Background="Transparent" BorderBrush="Transparent" Foreground="White" FontSize="25" Click="Button_Click"/>
                 </Border>
             </StackPanel>
             <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="10">
+                <Border Width="200" Height="50" CornerRadius="20" Background="Violet" Margin="0 0 10 0">
+                    <Button Content="Все заказы" Background="Transparent" BorderBrush="Transparent" Foreground="White" FontSize="20" Click="Button_Click_4"/>
+                </Border>
                 <ComboBox Width="250" Height="50" Name="categoryFilter" SelectionChanged="categoryFilter_SelectionChanged" DisplayMemberPath="Title"/>
             </StackPanel>
         </StackPanel>

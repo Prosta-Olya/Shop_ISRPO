@@ -3,27 +3,71 @@
   "WorkspaceRootPath": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\shop\\pages\\add.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\add.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\shop\\pages\\autorisationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\autorisationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\shop\\pages\\sellerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\sellerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\shop\\pages\\sellerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\sellerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\shop\\pages\\add.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\add.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\shop\\pages\\redact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\redact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\redact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\shop\\pages\\redact.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\userorderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\userorderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\lkpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\lkpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\lkpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\lkpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\orderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\orderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\userorderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\userorderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\allordersusers.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\allordersusers.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\allordersusers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\allordersusers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\sellerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\sellerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\orderspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\orderspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\sellerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\sellerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\add.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\add.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\add.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\add.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\autorisationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\autorisationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\redact.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\redact.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -35,32 +79,12 @@
       "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\autorisationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\autorisationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\shop\\pages\\autorisationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\autorisationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\lkpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\lkpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\shopmodel.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:shopmodel.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\lkpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{410DC7BD-E5DC-4612-98E6-2E37A4319D60}|Shop.csproj|solutionrelative:pages\\lkpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -70,49 +94,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Add.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Add.xaml.cs",
-              "RelativeDocumentMoniker": "pages\\Add.xaml.cs",
-              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Add.xaml.cs",
-              "RelativeToolTip": "pages\\Add.xaml.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAiwBoAAAAlAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "UserOrderPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\UserOrderPage.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\UserOrderPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\UserOrderPage.xaml.cs",
+              "RelativeToolTip": "pages\\UserOrderPage.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T17:00:06.773Z",
+              "WhenOpened": "2026-04-06T04:51:57.801Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Add.xaml",
-              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Add.xaml",
-              "RelativeDocumentMoniker": "pages\\Add.xaml",
-              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Add.xaml",
-              "RelativeToolTip": "pages\\Add.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-05T16:57:50.608Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "pages\\Redact.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Redact.xaml.cs",
-              "RelativeDocumentMoniker": "pages\\Redact.xaml.cs",
-              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Redact.xaml.cs",
-              "RelativeToolTip": "pages\\Redact.xaml.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAiwDwAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T15:35:54.16Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "Redact.xaml",
               "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Redact.xaml",
               "RelativeDocumentMoniker": "pages\\Redact.xaml",
@@ -124,56 +123,157 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "pages\\SellerPage.xaml.cs",
+              "DocumentIndex": 9,
+              "Title": "SellerPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\SellerPage.xaml.cs",
               "RelativeDocumentMoniker": "pages\\SellerPage.xaml.cs",
               "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\SellerPage.xaml.cs",
               "RelativeToolTip": "pages\\SellerPage.xaml.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAkwFMAAAA5AAAAAAAAAA==",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwv2UAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T15:03:40.361Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T15:03:40.361Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "SellerPage.xaml",
-              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\SellerPage.xaml",
-              "RelativeDocumentMoniker": "pages\\SellerPage.xaml",
-              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\SellerPage.xaml",
-              "RelativeToolTip": "pages\\SellerPage.xaml",
+              "DocumentIndex": 6,
+              "Title": "UserOrderPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\UserOrderPage.xaml",
+              "RelativeDocumentMoniker": "pages\\UserOrderPage.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\UserOrderPage.xaml",
+              "RelativeToolTip": "pages\\UserOrderPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-05T14:56:25.506Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-06T04:46:02.176Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 5,
+              "Title": "pages\\OrdersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\OrdersPage.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\OrdersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\OrdersPage.xaml.cs",
+              "RelativeToolTip": "pages\\OrdersPage.xaml.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:33:41.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "LKPage.xaml",
               "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\LKPage.xaml",
               "RelativeDocumentMoniker": "pages\\LKPage.xaml",
               "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\LKPage.xaml",
               "RelativeToolTip": "pages\\LKPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-12T10:37:50.519Z",
+              "WhenOpened": "2026-03-12T10:37:50.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LKPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\LKPage.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\LKPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\LKPage.xaml.cs",
+              "RelativeToolTip": "pages\\LKPage.xaml.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAcwIYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T10:41:12.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AutorisationPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AutorisationPage.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\AutorisationPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AutorisationPage.xaml.cs",
+              "RelativeToolTip": "pages\\AutorisationPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T04:13:05.787Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "AllOrdersUsers.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AllOrdersUsers.xaml",
+              "RelativeDocumentMoniker": "pages\\AllOrdersUsers.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AllOrdersUsers.xaml",
+              "RelativeToolTip": "pages\\AllOrdersUsers.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-06T05:10:23.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AllOrdersUsers.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AllOrdersUsers.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\AllOrdersUsers.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AllOrdersUsers.xaml.cs",
+              "RelativeToolTip": "pages\\AllOrdersUsers.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T05:15:11.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrdersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\OrdersPage.xaml",
+              "RelativeDocumentMoniker": "pages\\OrdersPage.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\OrdersPage.xaml",
+              "RelativeToolTip": "pages\\OrdersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-06T04:30:12.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Add.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Add.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\Add.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Add.xaml.cs",
+              "RelativeToolTip": "pages\\Add.xaml.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAiwBoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T17:00:06.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Add.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Add.xaml",
+              "RelativeDocumentMoniker": "pages\\Add.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Add.xaml",
+              "RelativeToolTip": "pages\\Add.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-05T16:57:50.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SellerPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\SellerPage.xaml",
+              "RelativeDocumentMoniker": "pages\\SellerPage.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\SellerPage.xaml",
+              "RelativeToolTip": "pages\\SellerPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-05T14:56:25.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "AutorisationPage.xaml",
               "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AutorisationPage.xaml",
               "RelativeDocumentMoniker": "pages\\AutorisationPage.xaml",
               "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AutorisationPage.xaml",
               "RelativeToolTip": "pages\\AutorisationPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-12T10:36:35.56Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-12T10:36:35.56Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 18,
               "Title": "RegisterPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\RegisterPage.xaml.cs",
               "RelativeDocumentMoniker": "pages\\RegisterPage.xaml.cs",
@@ -181,24 +281,34 @@
               "RelativeToolTip": "pages\\RegisterPage.xaml.cs",
               "ViewState": "AgIAACIAAAAAAAAAAAAQwDQAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T10:29:55.741Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-12T10:29:55.741Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "RegisterPage.xaml",
               "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\RegisterPage.xaml",
               "RelativeDocumentMoniker": "pages\\RegisterPage.xaml",
               "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\RegisterPage.xaml",
               "RelativeToolTip": "pages\\RegisterPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-12T10:26:47.811Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-12T10:26:47.811Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 16,
+              "Title": "pages\\Redact.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Redact.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\Redact.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\Redact.xaml.cs",
+              "RelativeToolTip": "pages\\Redact.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAiwDwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T15:35:54.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "AdminPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AdminPage.xaml.cs",
               "RelativeDocumentMoniker": "pages\\AdminPage.xaml.cs",
@@ -206,37 +316,22 @@
               "RelativeToolTip": "pages\\AdminPage.xaml.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAswBoAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-26T04:30:44.707Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-26T04:30:44.707Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 19,
               "Title": "AdminPage.xaml",
               "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AdminPage.xaml",
               "RelativeDocumentMoniker": "pages\\AdminPage.xaml",
               "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AdminPage.xaml",
               "RelativeToolTip": "pages\\AdminPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-26T04:30:29.962Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-26T04:30:29.962Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "AutorisationPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AutorisationPage.xaml.cs",
-              "RelativeDocumentMoniker": "pages\\AutorisationPage.xaml.cs",
-              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\AutorisationPage.xaml.cs",
-              "RelativeToolTip": "pages\\AutorisationPage.xaml.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAA0wDEAAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-26T04:13:05.787Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 20,
               "Title": "ShopModel.Context.cs",
               "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\ShopModel.Context.cs",
               "RelativeDocumentMoniker": "ShopModel.Context.cs",
@@ -244,20 +339,7 @@
               "RelativeToolTip": "ShopModel.Context.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T10:42:12.347Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "LKPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\LKPage.xaml.cs",
-              "RelativeDocumentMoniker": "pages\\LKPage.xaml.cs",
-              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Shop\\pages\\LKPage.xaml.cs",
-              "RelativeToolTip": "pages\\LKPage.xaml.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAABFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T10:41:12.786Z"
+              "WhenOpened": "2026-03-12T10:42:12.347Z"
             }
           ]
         }
