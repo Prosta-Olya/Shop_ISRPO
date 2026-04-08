@@ -57,6 +57,25 @@ namespace Shop.pages
             try
             {
                 DB.Context.SaveChanges();
+
+                if (_currentUser.RoleId == 0)
+                {
+                    var existingCustomer = DB.Context.Customers.FirstOrDefault(c => c.UserId == _currentUser.Id);
+
+                    if (existingCustomer == null)
+                    {
+                        Customers customer = new Customers
+                        {
+                            UserId = _currentUser.Id,
+                            Phone = "",
+                            Email = "",
+                            Address = ""
+                        };
+                        DB.Context.Customers.Add(customer);
+                        DB.Context.SaveChanges();
+                    }
+                }
+
                 MessageBox.Show("Информация сохранена", "Сообщение", MessageBoxButton.OK, MessageBoxImage.Information);
                 NavigationService.Navigate(new pages.LKPage(DataContext as Users));
             }

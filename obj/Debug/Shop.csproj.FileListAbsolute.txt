@@ -37,6 +37,6 @@ C:\Users\Ольга\Desktop\Shop\obj\Debug\pages\OrdersPage.g.cs
 C:\Users\Ольга\Desktop\Shop\obj\Debug\pages\UserOrderPage.g.cs
 C:\Users\Ольга\Desktop\Shop\obj\Debug\pages\OrdersPage.baml
 C:\Users\Ольга\Desktop\Shop\obj\Debug\pages\UserOrderPage.baml
-C:\Users\Ольга\Desktop\Shop\obj\Debug\Shop.exe.config
 C:\Users\Ольга\Desktop\Shop\obj\Debug\pages\AllOrdersUsers.g.cs
 C:\Users\Ольга\Desktop\Shop\obj\Debug\pages\AllOrdersUsers.baml
+C:\Users\Ольга\Desktop\Shop\obj\Debug\Shop.exe.config

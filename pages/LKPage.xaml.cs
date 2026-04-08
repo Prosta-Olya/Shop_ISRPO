@@ -121,7 +121,6 @@ namespace Shop.pages
         {
             try
             {
-                // 🔥 ПРОВЕРКА: существует ли пользователь в БД?
                 var existingUser = DB.Context.Users.FirstOrDefault(u => u.Id == user.Id);
 
                 if (existingUser == null)
@@ -139,16 +138,35 @@ namespace Shop.pages
                     return;
                 }
 
-                // Создаём заказ
+                if (listSelectedProducts.Count == 0)
+                {
+                    MessageBox.Show("Корзина пуста! Добавьте товары перед оформлением заказа.", "Внимание",
+                        MessageBoxButton.OK, MessageBoxImage.Warning);
+                    return;
+                }
+
                 Orders order = new Orders
                 {
                     OrderDate = DateTime.Now,
-                    CustomerId = existingUser.Id, // Используем Id из БД
+                    CustomerId = existingUser.Id,
                     TotalCost = price,
                     Status = "оформлен"
                 };
 
                 DB.Context.Orders.Add(order);
+                DB.Context.SaveChanges();
+
+                foreach (var product in listSelectedProducts)
+                {
+                    OrderItems orderItem = new OrderItems
+                    {
+                        IdOrder = order.Id,
+                        IdProduct = product.Id,
+                        Count = (int)product.Count,
+                        Price = product.Price
+                    };
+                    DB.Context.OrderItems.Add(orderItem);
+                }
                 DB.Context.SaveChanges();
 
                 price = 0;

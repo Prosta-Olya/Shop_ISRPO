@@ -27,16 +27,21 @@ namespace Shop.pages
         {
             InitializeComponent();
 
-            var loadedOrder = DB.Context.Orders
-       .Include("OrderItems.Products")
-       .FirstOrDefault(o => o.Id == order.Id);
-
-            if (loadedOrder?.OrderItems != null)
+            try
             {
-                OrderGrid.ItemsSource = loadedOrder.OrderItems.ToList();
+                var orderItems = DB.Context.OrderItems
+                .Include(oi => oi.Products)
+                .Where(oi => oi.IdOrder == order.Id)
+                .ToList();
+
+                OrderGrid.ItemsSource = orderItems;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Ошибка загрузки товаров: {ex.Message}", "Ошибка",
+                MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
-
 
         private void Button_Click(object sender, RoutedEventArgs e)
         {

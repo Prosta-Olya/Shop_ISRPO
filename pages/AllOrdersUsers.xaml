@@ -34,7 +34,7 @@ IsReadOnly="True"
 Background="White" Margin="20" FontSize="16"
 SelectionMode="Single">
             <DataGrid.Columns>
-                <DataGridTextColumn Header="Пользователь" Binding="{Binding Users.Login}" Width="*"/>
+                <DataGridTextColumn Header="Пользователь" Binding="{Binding Customers.Login}" Width="*"/>
                 <DataGridTextColumn Header="Дата" Binding="{Binding OrderDate}" Width="*"/>
                 <DataGridTextColumn Header="Итоговая стоимость" Binding="{Binding TotalCost}" Width="*"/>
                 <DataGridTextColumn Header="Статус" Binding="{Binding Status}" Width="*"/>
